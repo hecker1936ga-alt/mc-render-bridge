@@ -252,4 +252,4 @@ setInterval(() => {
 }, 30000);
 
 server.on("upgrade", (req) => console.log("UPGRADE", req.url));
-server.listen(PORT, () => console.log("Listening on", PORT));
+server.listen(PORT, "0.0.0.0", () => console.log("Listening on", PORT));
